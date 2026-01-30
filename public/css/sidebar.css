@@ -1,0 +1,249 @@
+*, ::after, ::before
+{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root
+{
+    --color--icon: #6366F1;
+    --color-bg-selected: #EBECF2;
+    --color-bg-white: #fff;
+    --color-text-primary: #526581;
+    --color-text-primary-selected: #000;
+    --color-text-secondary: #8491a5;
+}
+
+body
+{
+    font-size:10px !important;
+    background-color: #F3F4F6 !important;
+    font-family: Montserrat, sans-serif !important;
+    color: var(--color-text-primary) !important;
+    background-size: cover;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.sidebar
+{
+
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    background: #111827;
+    width: 90px;
+    overflow: hidden;
+    padding: 2rem .2rem;
+    border-radius: 0rem 0rem 2rem 0rem;
+    transition: all .4s ease-in-out;
+    height: 95%;
+    box-shadow: 0 5px 7px #495A70;
+    font-size: 1.08rem;
+
+}
+
+
+.sidebar-extended
+{
+    padding: 2rem .2rem 2rem 2rem;
+    width: 350px;
+}
+
+
+.sidebar-extended .sidebar-element-logo .sidebar-icon-logo
+{
+    transform: scale(2)  translateY(.1rem);
+
+}
+
+
+
+.sidebar-list
+{
+
+    list-style: none;
+    display: flex;
+    width: 100%;
+    padding: 0;
+    height: 100%;
+    flex-direction: column;
+    transition: all .4s ease-in-out;
+}
+.sidebar-element
+{
+
+    padding: .4rem 1.5rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    color: #E5E7EB;
+    fill: #E5E7EB;
+    text-wrap: nowrap;
+    transition: all .4s ease-in-out;
+}
+
+.sidebar-sublist
+{
+
+    position:relative;
+    list-style: none;
+    padding: 0rem 0 0rem 0rem;
+    transition: all .4s ease-in-out;
+    margin: 0;
+    height: fit-content;
+    display: none;
+    flex-direction: column;
+    gap: .7rem;
+
+}
+.sidebar-sublist-element
+{
+    padding: .5rem 0;
+    color: #a3b0c4;
+    font-size: .9rem;
+    text-wrap: nowrap;
+    border-radius: 10px;
+    width: 100%;
+
+}
+
+
+
+.sidebar-element-logo
+{
+    padding: .8rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 2.5rem;
+
+}
+.sidebar-link:hover
+{
+    background-color: var(--color-bg-selected) !important;
+    color: var(--color-text-primary-selected) !important;
+    cursor: pointer;
+}
+.sidebar-element:has(.sidebar-icon-logo)
+{
+    margin-bottom: 1rem;
+}
+.sidebar-hide
+{
+    overflow: hidden;
+}
+.sidebar-icon
+{
+
+    width: 70%;
+    font-size: 1.5rem;
+    text-align: center;
+    overflow: hidden;
+    justify-self: center;
+}
+.sidebar-icon-logo
+{
+    color: #E5E7EB;;
+    justify-self: center;
+    width: 60px;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+    transition: transform .4s;
+    max-width: 60px;
+}
+
+.sidebar-text
+{
+
+    text-transform: capitalize;
+}
+
+.sidebar-user
+{
+    justify-self: center;
+    width: 40px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 50%;
+}
+.sidebar-element-user
+{
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    overflow: hidden;
+    gap: 1rem;
+
+    width: 100%;
+    margin-top: auto;
+}
+.sidebar-text-info
+{
+
+    font-size: .7em;
+}
+.sidebar-footer
+{
+    margin-top: auto;
+    width: 100%;
+    gap: 1rem;
+    align-items: center;
+
+}
+
+.sidebar-header
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+
+}
+.sidebar-container
+{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #8491a5 white;
+
+}
+
+.sidebar-sublist
+{
+    width: 100%;
+}
+
+.sidebar-sublist-element
+{
+
+    width: 100%;
+}
+
+.sidebar-link
+{
+    font-size: 1rem;
+    padding: .5rem 1.3rem .5rem 0;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    overflow: hidden;
+    gap: .8rem;
+    align-items: center;
+    width: 100%;
+    color: #E5E7EB !important;
+    fill: #E5E7EB !important;
+    text-decoration: none;
+
+}
